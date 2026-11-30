@@ -1,0 +1,63 @@
+{
+  "extends": "../../../tsconfig.base.client.json",
+  "compilerOptions": {
+    "rootDir": "src",
+    "outDir": "lib/types",
+    "tsBuildInfoFile": "lib/tsconfig.client.tsbuildinfo"
+  },
+  "include": [
+    "src/client",
+    "src/catalog.ts",
+    "src/catalog-data.ts",
+    "src/creator-data-contract.ts",
+    "src/editorial-contract.ts",
+    "src/manual-publication-contract.ts",
+    "src/platform-account-contract.ts",
+    "src/public-trends.ts",
+    "src/radar-sources.ts",
+    "src/studio-contract.ts",
+    "src/wechat-markdown.ts",
+    "src/wechat-package-html.ts",
+    "src/wechat-style.ts",
+    "src/types.ts",
+    "src/result-records.ts",
+    "src/task-catalog.ts",
+    "src/wire.ts"
+  ],
+  "references": [
+    { "path": "../../api/remotes/tsconfig.client.json" },
+    { "path": "../../api/workspace-files/tsconfig.client.json" },
+    { "path": "../../core/session" },
+    { "path": "../../util/brand" },
+    {
+      "path": "../../../vendor/cordis"
+    },
+    {
+      "path": "../../client/locale/tsconfig.client.json"
+    },
+    {
+      "path": "../../client/ui-layout"
+    },
+    {
+      "path": "../../client/ui-primitives"
+    },
+    {
+      "path": "../../client/ui-renderer"
+    },
+    {
+      "path": "../../client/ui-sidebar"
+    },
+    {
+      "path": "../../client/ui-sidebar-documentpreview/tsconfig.client.json"
+    },
+    {
+      "path": "../../client/ui-slots"
+    },
+    {
+      "path": "../../client/ui-settings/tsconfig.client.json"
+    },
+    {
+      "path": "../../client/ui-workspace"
+    }
+  ]
+}

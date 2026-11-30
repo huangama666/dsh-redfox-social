@@ -1,0 +1,3 @@
+- insert:
+    - id: redfox-social
+      name: '@deepseek-ai/dsh-redfox-social'
